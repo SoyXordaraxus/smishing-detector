@@ -1,0 +1,34 @@
+{
+  "version_normalizacion": "3",
+  "mensajes_unicos": 419,
+  "por_clase": {
+    "0": 169,
+    "1": 20,
+    "2": 230
+  },
+  "hiperparametros": {
+    "clf__C": 3.5,
+    "clf__class_weight": "ninguno"
+  },
+  "f1_macro_validacion_cruzada": 0.9286288958824169,
+  "exactitud_prueba": 1.0,
+  "f1_macro_prueba": 1.0,
+  "falsos_negativos_criticos": 0,
+  "matriz_confusion": [
+    [
+      34,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      46
+    ]
+  ]
+}

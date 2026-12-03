@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detector de Smishing"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pega un mensaje de WhatsApp/Telegram o analiza una captura de pantalla:"
+            android:textSize="14sp"
+            android:textColor="#455A64"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etMensajeInput"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="@android:drawable/edit_text"
+            android:gravity="top|start"
+            android:hint="Ej. BBVA: Su cuenta ha sido suspendida, ingrese aquí..."
+            android:textColor="#000000"
+            android:textColorHint="#757575"
+            android:inputType="textMultiLine"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnAnalizarTexto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#1E88E5"
+            android:text="Analizar Texto"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnSeleccionarCaptura"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#00897B"
+            android:text="Analizar Captura de Pantalla"
+            android:textColor="#FFFFFF" />
+        <Button
+            android:id="@+id/btnLimpiar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#78909C"
+            android:text="Limpiar Mensaje"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+</ScrollView>
